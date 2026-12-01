@@ -61,8 +61,8 @@ Sou desenvolvedora full stack com foco em **PHP e Laravel no back-end** e **Reac
 
 ## 💼 Trajetória
 
-### 🟣 Desenvolvedora Full Stack · Lampejos (Martech)
-`jan 2022 – atual`
+### 🟣 Lampejos (Martech)
+`jul 2019 – atual` · Engenheira Full Stack (2019–2021) → Desenvolvedora Full Stack (2022–atual)
 
 - Desenvolvo aplicações web de ponta a ponta para clientes: back-end em PHP/Laravel, front-end em React e TypeScript, APIs REST, banco de dados e automações
 - Reconstruí um e-commerce em PHP e levei a **nota mobile de 31 para 94**
@@ -70,10 +70,6 @@ Sou desenvolvedora full stack com foco em **PHP e Laravel no back-end** e **Reac
 - Gerenciei um **sistema de editais com IA e mais de 10 mil usuários**
 - Criei sistemas de doação, inscrição com pagamento integrado e automações com n8n, Typebot e Supabase (RAG)
 - Montei o fluxo de deploy em DEV e PROD com GitHub Actions e ferramentas internas como extensões do Chrome
-
-### 🟣 Engenheira Full Stack · Lampejos (Martech)
-`jul 2019 – dez 2021`
-
 - Testes, depuração e evolução de interfaces conforme as necessidades dos clientes, com Jest, Cypress, Scrum e Kanban
 - Aumentei em **80% a conversão de um e-commerce em 60 dias**
 - Criei um projeto acessível **premiado no Mídia Digital 2021** 🏆
