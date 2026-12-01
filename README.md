@@ -107,8 +107,8 @@ Sou desenvolvedora full stack com foco em **PHP e Laravel no back-end** e **Reac
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rafaelamiranda&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelamiranda&layout=compact&hide_border=true&theme=tokyonight" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rafaelamiranda&theme=tokyonight" alt="Estatísticas do GitHub" />
+<img height="165" src="https://streak-stats.demolab.com/?user=rafaelamiranda&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 
 </div>
 
